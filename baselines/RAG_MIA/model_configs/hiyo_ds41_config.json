@@ -1,0 +1,18 @@
+{
+    "model_info":{
+        "provider":"hiyo",
+        "name":"deepseek-v4.1-flash"
+    },
+    "api_key_info":{
+        "api_keys":[
+            "set HIYO_API_KEY instead"
+        ],
+        "api_key_use": 0
+    },
+    "params":{
+        "temperature":0.6,
+        "seed":100,
+        "gpus":[],
+        "max_output_tokens": 2048
+    }
+}

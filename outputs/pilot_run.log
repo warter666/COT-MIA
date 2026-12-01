@@ -1,0 +1,19 @@
+corpus=3633  index=2633  non_members=1000
+calls=300  condition=cot  model=deepseek-v4.1-flash
+
+[yes] n=150
+  trace_len  mean=103.7 median=72.0
+  answer_len mean=53.6
+  overlap(T,A) mean=0.689
+  doc-specific facts  answer=87  trace=100  (trace-only gain=13)
+  self-retrieval rate=0.93
+
+[no] n=150
+  trace_len  mean=147.2 median=134.0
+  answer_len mean=72.8
+  overlap(T,A) mean=0.580
+  doc-specific facts  answer=0  trace=0  (trace-only gain=0)
+  self-retrieval rate=0.00
+
+trace availability=90.33%
+saved -> /home/tbtb/labs/COT-MIA/outputs/pilot/pilot_cot_300.jsonl

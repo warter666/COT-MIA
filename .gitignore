@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.tar.gz
+run.log
+outputs/colab_*.jsonl
+.ipynb_checkpoints/
